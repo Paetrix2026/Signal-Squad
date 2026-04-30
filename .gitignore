@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env.local
+.env
+*.log
+dist/
+build/
+.git/index.lock
+pnpm-lock.yaml
+package-lock.json

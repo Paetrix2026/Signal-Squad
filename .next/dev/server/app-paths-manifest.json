@@ -1,0 +1,8 @@
+{
+  "/autopsy/page": "app/autopsy/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/radar/page": "app/radar/page.js",
+  "/review-queue/page": "app/review-queue/page.js",
+  "/velocity/page": "app/velocity/page.js"
+}

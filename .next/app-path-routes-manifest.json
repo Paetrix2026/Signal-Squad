@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/autopsy/page": "/autopsy",
+  "/dashboard/page": "/dashboard",
+  "/page": "/",
+  "/radar/page": "/radar",
+  "/review-queue/page": "/review-queue",
+  "/velocity/page": "/velocity"
+}
